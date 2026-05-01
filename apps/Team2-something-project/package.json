@@ -1,0 +1,44 @@
+{
+  "name": "@org/something-project",
+  "version": "0.0.1",
+  "private": true,
+  "dependencies": {
+    "next": "~16.1.6",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "nx": {
+    "name": "something-project",
+    "targets": {
+      "build": {
+        "options": {
+          "cwd": "apps/Team2-something-project",
+          "command": "env -u NO_COLOR NEXT_IGNORE_INCORRECT_LOCKFILE=1 next build --webpack"
+        }
+      },
+      "dev": {
+        "options": {
+          "cwd": "apps/Team2-something-project",
+          "command": "env -u NO_COLOR NEXT_IGNORE_INCORRECT_LOCKFILE=1 next dev -p 3001"
+        }
+      },
+      "start": {
+        "options": {
+          "cwd": "apps/Team2-something-project",
+          "command": "env -u NO_COLOR NEXT_IGNORE_INCORRECT_LOCKFILE=1 next start -p 3001"
+        }
+      },
+      "serve-static": {
+        "options": {
+          "cwd": "apps/Team2-something-project",
+          "command": "env -u NO_COLOR NEXT_IGNORE_INCORRECT_LOCKFILE=1 next start -p 3001"
+        }
+      },
+      "test": {
+        "options": {
+          "passWithNoTests": true
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compileOnSave": false,
+  "files": [],
+  "references": [
+    {
+      "path": "./apps/api-e2e"
+    },
+    {
+      "path": "./apps/Team2-something-project-e2e"
+    },
+    {
+      "path": "./apps/Team2-something-project"
+    },
+    {
+      "path": "./apps/TOM-api"
+    },
+    {
+      "path": "./apps/TOM-web"
+    },
+    {
+      "path": "./apps/TimeLine-e2e"
+    },
+    {
+      "path": "./apps/TimeLine"
+    }
+  ]
+}
